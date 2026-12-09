@@ -1,0 +1,52 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ODM.Host/0.1.0": {
+        "dependencies": {
+          "ODM.Core": "1.0.0",
+          "ODM.Core.Reference": "1.0.0.0"
+        },
+        "runtime": {
+          "ODM.Host.dll": {}
+        }
+      },
+      "ODM.Core/1.0.0": {
+        "runtime": {
+          "ODM.Core.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "ODM.Core.Reference/1.0.0.0": {
+        "runtime": {
+          "ODM.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ODM.Host/0.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ODM.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ODM.Core.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

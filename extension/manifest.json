@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "ODM (ORX Download Manager)",
+  "version": "0.1.0",
+  "description": "Send downloads to ODM (ORX Download Manager) and pick the video quality right on the page.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnHNsdaIxM/RLPe8J9+L7ESwZszn5d/EtQ1apX6Pe43xncTYaKhLcvveQhSnaBVNwNzj06eGCUnP4/ebXSLXKhXjOH0OPvZAjM8t+vaj2eu4gkp5GokePs4J3b2sXI2r9bxkTjgGPLo5aRE+Uki1yuaN9xuZciEy2qgIiqLxgK+LhNxmkEVIKmdpuaIt0xtYPpRBfgBGJYIi4GFVdmwoCZb2t9jevifbStQk/zlJK/AI+GraJ+vxLZ/S+Pe9HZv57GMFKnZo1ztOshRa+sw5obnGc3AoGaAhEgH38/AVdEZ2Jf7u42po5k8VQE4QWh80Y0WrYFaeM8M2858YOn0EipQIDAQAB",
+  "minimum_chrome_version": "109",
+  "permissions": [
+    "nativeMessaging",
+    "storage",
+    "contextMenus",
+    "activeTab",
+    "tabs",
+    "cookies",
+    "downloads"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "ODM",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
